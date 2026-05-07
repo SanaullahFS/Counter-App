@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+       
+            color: red;
+            font-size:180px;
+            border: 5px solid gray;
+            border-radius: 50px;
+            display: inline;
+            
+            
+        }
+        button {
+            color: rgb(250, 255, 254);
+            background-color: rgb(32, 32, 32);
+            font-size: larger;
+            font-weight: bold;
+          
+            
+        }
+
+    </style>
+</head>
+<body>
+    <h1>0</h1>
+    <br> <br>
+    <button> Counter</button>
+    <br> <br>
+    <button class="countreset">Reset Count</button>
+
+   
+</body>
+<script>
+    let head = document.querySelector("h1")
+    let btn = document.querySelector("button")
+    let btnr = document.querySelector(".countreset")
+    let count = 0
+
+    btn.addEventListener("click",()=>{
+        count++
+        head.textContent =count
+
+    })
+   btnr.addEventListener("click",()=>{
+    count = 0
+    head.textContent =  count
+   })
+</script>
+</html>
